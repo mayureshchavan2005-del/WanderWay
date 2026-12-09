@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Payment Page</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
@@ -14,23 +15,37 @@
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
         </nav>
+        <img src="assets/images/WanderWay-Logo.jfif" alt="WanderWay Logo" width="100%">
     </header>
-    <img src="assets/images/WanderWay-Logo.jfif" alt="WanderWay Logo" width="100%">
+    
 <hr>
     <h1><mark>Payment Page</mark></h1>
-    <p>Select Your Payment Method</p>
-    <input type="radio" name="payment">
+    <p align="center">Select Your Payment Method</p>
+
+<form action="confirmation.html" method="get" id="payment-options">
+
+    <input type="radio" name="payment" value="UPI" required>
     <label>UPI</label>
     <br><br>
-    <input type="radio" name="payment">
+
+    <input type="radio" name="payment" value="Debit Card">
     <label>DEBIT CARD</label>
     <br><br>
-    <input type="radio" name="payment">
+
+    <input type="radio" name="payment" value="Credit Card">
     <label>CREDIT CARD</label>
     <br><br>
-    <input type="radio" name="payment">
+
+    <input type="radio" name="payment" value="Net Banking">
     <label>NET BANKING</label>
     <br><br>
-     <a href="index.html">Back To Home</a>
+
+    <button type="submit">Pay Now</button>
+
+</form>
+
+<p align="center">
+    <a href="index.html">Back To Home</a>
+</p>
 </body>
 </html>
