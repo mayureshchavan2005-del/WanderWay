@@ -161,7 +161,7 @@ section p {
     font-weight: bold;
 }
 
-* About Us Page */
+/* About Us Page */
 
 #about {
     text-align: center;
@@ -214,88 +214,7 @@ section p {
     line-height: 1.6;
 }
 
-/* Contact Form */
 
-form {
-    text-align: center;
-    padding: 25px;
-}
-
-form input,
-form textarea {
-    padding: 10px;
-    width: 250px;
-    border: 1px solid gray;
-    border-radius: 5px;
-}
-
-form textarea {
-    height: 100px;
-}
-
-form button {
-    background-color: darkblue;
-    color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 5px;
-}
-
-/* Contact Details */
-
-body > h2,
-body > h3,
-body > p {
-    text-align: center;
-}
-
-body > h2,
-body > h3 {
-    color: darkblue;
-}
-
-body > a {
-    display: block;
-    text-align: center;
-    margin: 20px;
-}
-/* Booking Page */
-
-body > form {
-    background-color: lightblue;
-    width: 80%;
-    max-width: 500px;
-    margin: 20px auto;
-    padding: 25px;
-    border-radius: 10px;
-    text-align: left;
-}
-
-body > form label {
-    display: inline-block;
-    color: darkblue;
-    font-size: 18px;
-    margin-bottom: 8px;
-}
-
-body > form input,
-body > form select {
-    width: 100%;
-    padding: 10px;
-    margin-bottom: 15px;
-    border: 1px solid gray;
-    border-radius: 5px;
-    box-sizing: border-box;
-}
-
-body > form button {
-    background-color: darkblue;
-    color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
 /* Payment Page */
 
 #payment-options {
@@ -544,4 +463,310 @@ footer {
 footer p {
     font-size: 16px;
     margin: 10px;
+}
+
+/* Destination Page Layout */
+
+.destination-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 25px;
+}
+
+.destination-card {
+    background-color: #f5f9fc;
+    padding: 20px;
+    margin: 0;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px lightgray;
+    transition: 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+}
+
+.destination-card h3 {
+    color: #173f5f;
+    font-size: 24px;
+}
+
+.destination-card p {
+    color: #444;
+    font-size: 16px;
+}
+
+.destination-card img {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.destination-card a {
+    display: inline-block;
+    background-color: #173f5f;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.destination-card a:hover {
+    background-color: #e87524;
+}
+
+/* Domestic Packages Layout */
+
+#packages {
+    text-align: center;
+    padding: 20px;
+}
+
+#packages h2 {
+    color: #173f5f;
+    font-size: 30px;
+}
+
+#packages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+#packages h2 {
+    grid-column: 1 / -1;
+}
+
+.package-card {
+    margin: 0;
+    background-color: #f5f9fc;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px lightgray;
+}
+
+.package-card button {
+    background-color: #173f5f;
+    padding: 12px 22px;
+    border-radius: 20px;
+}
+
+.package-card button:hover {
+    background-color: #e87524;
+}
+/* International Destinations Layout */
+
+.destination-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.destination-card {
+    margin: 0;
+    padding: 15px;
+    text-align: center;
+}
+
+/* International Package Improvements */
+
+#packages {
+    text-align: center;
+    padding: 20px;
+}
+
+.package-card {
+    background-color: #f5f9fc;
+    border: 1px solid #dce8f0;
+    transition: 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px lightgray;
+}
+
+.package-card h3 {
+    color: #173f5f;
+}
+
+.package-card button {
+    background-color: #173f5f;
+    font-size: 16px;
+}
+
+.package-card button:hover {
+    background-color: #e87524;
+}
+/* New Booking Form */
+
+form {
+    background-color: #f5f9fc;
+    width: 50%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px lightgray;
+    text-align: center;
+}
+
+form label {
+    display: block;
+    color: #173f5f;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+form input,
+form select {
+    width: 80%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+form button {
+    background-color: #173f5f;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #e87524;
+}
+/* Booking Form */
+
+form {
+    background-color: #f5f9fc;
+    width: 50%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px lightgray;
+    text-align: center;
+}
+
+form label {
+    display: block;
+    color: #173f5f;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+form input,
+form select {
+    width: 80%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+form button {
+    background-color: #173f5f;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Payment Page Design */
+
+#payment-options {
+    background-color: #f5f9fc;
+    width: 80%;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px lightgray;
+    text-align: left;
+}
+
+#payment-options label {
+    display: inline-block;
+    color: #173f5f;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+#payment-options input[type="radio"] {
+    width: auto;
+    margin-bottom: 15px;
+}
+
+#payment-options button {
+    background-color: #173f5f;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#payment-options button:hover {
+    background-color: #e87524;
+}
+
+/* Booking Confirmation Page */
+
+#confirmation {
+    background-color: #eaf4ff;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 40px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px lightgray;
+}
+
+#confirmation h1 {
+    color: #173f5f;
+    font-size: 30px;
+}
+
+#confirmation h2 {
+    color: #e87524;
+    margin-bottom: 20px;
+}
+
+#confirmation p {
+    color: #444;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#confirmation a {
+    display: inline-block;
+    background-color: #173f5f;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 15px;
+}
+
+#confirmation a:hover {
+    background-color: #e87524;
+}
+/*New changes in about */
+#about {
+    background-color: #f5f9fc !important;
+    text-align: center;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 20px;
 }

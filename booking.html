@@ -30,7 +30,8 @@
     <br><br>
 
     <label>Domestic Tour:</label>
-    <select required>
+    <select name="domestic">
+        <option value="">Select Domestic Tours (Optional)</option>
         <option>Goa</option>
         <option>Manali</option>
         <option>Kerala</option>
@@ -43,7 +44,8 @@
         <option>Shillong</option>
         </select>
         <label>International Tours:</label>
-        <select required>
+       <select name="international">
+        <option value="">Select International Tours  (Optional)</option>
     <option>London</option>
     <option>Thailand</option>
     <option>Maldives</option>
@@ -58,11 +60,11 @@
     <br><br>
 
     <label>Travel Date:</label>
-    <input type="date" required>
+    <input type="date" name="traveldate" required>
     <br><br>
 
     <label>Number of Persons:</label>
-    <input type="number" min="1" required>
+    <input type="number" min="1" max="20" placeholder="Enter persons" required>
     <br><br>
 
     <button type="submit">Submit Booking</button>
